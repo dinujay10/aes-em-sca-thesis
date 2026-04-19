@@ -1,0 +1,14 @@
+# ============================================
+# EM-SCA Thesis Requirements
+# ============================================
+# Core numerical and signal processing
+numpy==1.24.4
+
+# Plotting and visualization
+matplotlib==3.7.1
+
+# Serial communication with Arduino
+pyserial==3.5
+
+# Optional: progress bars for scripts
+tqdm==4.66.1
